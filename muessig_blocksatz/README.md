@@ -11,20 +11,21 @@ Voller Neusatz im Original-Seitenformat des Papierbuchs, damit PDF-Seite = Buchs
 - 600 Seiten; deckt Buchseiten 1-562 (Kapitel 1 bis 20.6.4) plus "Zur Vertiefung" und Stichwortverzeichnis
 - 90,5% der 762 Abschnittsanker landen exakt auf der verifizierten Buchseite; Rest max. +1/+2 Seiten, lokal begrenzt und selbstheilend
 - Verweise aus Unterlagen der Form "Muessig S. 394" sind damit direkt im PDF auffindbar
+- Lesezeichen (Outline): alle 20 Kapitel plus 125 Abschnitte der Ebene x.y mit Buchtiteln, dazu "Zur Vertiefung" und "Stichwortverzeichnis"; das Lesezeichen-Panel öffnet beim Start automatisch; Sprungziele zeigen auf die tatsächliche Überschriftenseite (unabhängig verifiziert, 0 Abweichungen)
 - Bewusster Tradeoff: in rund 50 Bereichen wurden Schaubilder lokal bis auf 60% verkleinert, damit die Abschnitte auf ihrer Buchseite bleiben; 36 von 600 Seiten sind zu weniger als 70% gefüllt
 - Eine Leerseite (Buchseite 314, pad-bedingt) ist bekannt und korrekt
 
 ### Dateien (V5)
 
-- `muessig_v5_01` ... `muessig_v5_91`: Base64-Teile des PDF (90 x 500.500 Bytes + Teil 91 mit 374.370 Bytes)
+- `muessig_v5_01` ... `muessig_v5_91`: Base64-Teile des PDF (90 x 500.500 Bytes + Teil 91 mit 496.756 Bytes)
 - `ZUSAMMENBAU_V5.bat`: verbindet alle Teile, dekodiert und prüft die MD5
 
 ### Soll-Werte (V5)
 
 - PDF: `muessig_originalformat_v5.pdf`
-- Bytes: 33.622.130
-- MD5: 215c9388f3b5926c70e55422b559f02b
-- Seiten: 600, Bilder: 275
+- Bytes: 33.712.727
+- MD5: 22804225211f01488c7156d3ff4753e4
+- Seiten: 600, Bilder: 275, Lesezeichen: 22 Haupteinträge + 125 Abschnitte
 
 ## V4 Blocksatz-Neusatz (A4) - unverändert
 
