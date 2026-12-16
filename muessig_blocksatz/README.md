@@ -54,9 +54,12 @@ Voller Neusatz im durchgehenden Buchsatz (Reflow):
 
 ## Zusammenbau unter Windows
 
-Ordner mit allen 91 Teilen einer Version herunterladen, dann die passende BAT doppelklicken:
+In einen LEEREN, frischen Ordner alle 91 Teile einer Version herunterladen (die V5-Teile heissen muessig_v5_01.txt bis muessig_v5_91.txt), dann die passende BAT doppelklicken:
 
 - V5: `ZUSAMMENBAU_V5.bat` (ergibt `muessig_originalformat_v5.pdf`)
 - V4: `ZUSAMMENBAU.bat` (ergibt `muessig_blocksatz_v4.pdf`)
 
 Wichtig: Teile beider Versionen nicht beimischen. Wenn die MD5 nicht übereinstimmt, alle 91 Teile der betreffenden Version neu herunterladen.
+
+
+Hinweis: Die BAT prueft vorab, ob alle 91 Teile vorhanden sind, und am Ende die MD5. Bei MD5-Abweichung: alle 91 Teile frisch neu herunterladen.
